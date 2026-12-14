@@ -1,0 +1,27 @@
+# depslib dependency file v1.0
+1797236175 source:c:\users\mahbu\documents\glut_starter\main.cpp
+	<GL/freeglut.h>
+	<iostream>
+	<fstream>
+	<vector>
+	<cmath>
+	<cstdlib>
+
+1444795092 c:\users\mahbu\appdata\local\freeglut\include\gl\glut.h
+	"freeglut_std.h"
+
+1444795092 c:\users\mahbu\appdata\local\freeglut\include\gl\freeglut_std.h
+	<windows.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1444795092 c:\users\mahbu\appdata\local\freeglut\include\gl\freeglut.h
+	"freeglut_std.h"
+	"freeglut_ext.h"
+
+1444795092 c:\users\mahbu\appdata\local\freeglut\include\gl\freeglut_ext.h
+	<stdarg.h>
+
