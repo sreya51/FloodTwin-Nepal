@@ -1,7 +1,15 @@
 # FloodTwin Nepal
-### An Interactive 2D Flood Simulation and Emergency Routing System
+### An Interactive 2D Flood Simulation
 
 A Computer Graphics and Image Processing (CGIP) Lab project developed using C++, OpenGL, and FreeGLUT.
+
+## Implemented Features
+- Valley image rendering using OpenGL.
+- Sky and cloud detection.
+- Animated cloud movement.
+- Sky shimmer effect.
+- Floodwater detection using pixel colour analysis.
+- Animated water waves and shimmer effects.
 
 ## Technologies
 - C++
@@ -10,29 +18,25 @@ A Computer Graphics and Image Processing (CGIP) Lab project developed using C++,
 - Code::Blocks
 - MinGW/GCC
 
-## Project Files
+## Required Files
 - `main.cpp` – Main source code.
 - `GLUT_Starter.cbp` – Code::Blocks project file.
-- `freeglut.dll` – Required FreeGLUT runtime library.
-- `valley.bmp` – Required bitmap image.
-- `GLUT_Starter.exe` – Precompiled application.
+- `valley.bmp` – Input image (1200 × 800, 24-bit BMP).
+- `freeglut.dll` – Required runtime library.
 
 ## How to Run
 
-**Using Code::Blocks:**
-1. Download and extract the repository.
-2. Open `GLUT_Starter.cbp` in Code::Blocks.
-3. Make sure OpenGL and FreeGLUT are properly configured.
-4. Build and Run the project by pressing `F9`.
+1. Install Code::Blocks with MinGW/GCC.
+2. Configure OpenGL and FreeGLUT.
+3. Open `GLUT_Starter.cbp` in Code::Blocks.
+4. Ensure `valley.bmp` is available in the program's working directory.
+5. Ensure `freeglut.dll` is accessible to the executable.
+6. Build and Run the project by pressing `F9`.
 
-**Using the Executable:**
-1. Open the project folder.
-2. Make sure `freeglut.dll` and the required image files are accessible.
-3. Run `GLUT_Starter.exe`.
+## Run Using Executable
 
-## Requirements
-- Windows 10 or later
-- Code::Blocks with MinGW/GCC
-- OpenGL and FreeGLUT
+1. Open the `bin/Debug` folder.
+2. Ensure `GLUT_Starter.exe`, `freeglut.dll`, and `valley.bmp` are available.
+3. Double-click `GLUT_Starter.exe`.
 
 **Course:** Computer Graphics and Image Processing (CGIP) Lab
